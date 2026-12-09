@@ -101,6 +101,23 @@
     <project_license>GPL-3.0</project_license>
     <metadata_license>CC0-1.0</metadata_license>
     <releases>
+        <release version="0.10.11b" date="2026-12-15">
+            <url>https://retrodeck.readthedocs.io/en/latest/wiki_rd_versions/version_0.10.0b/0.10.11b/</url>
+            <description>
+                <p>ADDED:</p>
+                <ul>
+                    <li>PPSSPP: TODO.</li>
+                </ul>
+                <p>FIXED/CHANGED:</p>
+                <ul>
+                    <li>BIOS CHECKER: TODO.</li>
+                </ul>
+                <p>UPDATED:</p>
+                <ul>
+                    <li>Azahar, Dolphin, ES-DE, MAME, PCSX2, Ruffle, RPCS3, Solarus, SRM, Xemu, Vita3K, XRoar</li>
+                </ul>
+            </description>
+        </release>
         <release version="0.10.10b" date="2026-10-03">
             <url>https://retrodeck.readthedocs.io/en/latest/wiki_rd_versions/version_0.10.0b/0.10.10b/</url>
             <description>
