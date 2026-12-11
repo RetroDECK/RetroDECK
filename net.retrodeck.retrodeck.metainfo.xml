@@ -106,15 +106,15 @@
             <description>
                 <p>ADDED:</p>
                 <ul>
-                    <li>PPSSPP: TODO.</li>
+                    <li>Easter Eggs: Added some more easter eggs.</li>
                 </ul>
                 <p>FIXED/CHANGED:</p>
                 <ul>
-                    <li>BIOS CHECKER: TODO.</li>
+                    <li>Easter Eggs: Updated for 2027.</li>
                 </ul>
                 <p>UPDATED:</p>
                 <ul>
-                    <li>Azahar, Dolphin, ES-DE, MAME, PCSX2, Ruffle, RPCS3, Solarus, SRM, Xemu, Vita3K, XRoar</li>
+                    <li>Azahar, Dolphin, PPSSPP, RPCS3, Ruffle, SRM, Vita3K, xroar</li>
                 </ul>
             </description>
         </release>

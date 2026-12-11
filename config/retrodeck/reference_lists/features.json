@@ -44,20 +44,34 @@
     }
   },
   "splash_screens": {
-    "new_year": {
-      "start_date": "1231",
-      "end_date": "0101",
-      "start_time": "0000",
-      "end_time": "2359",
-      "holiday_type": "stable",
-      "filename": "rd-new-year-splash.svg"
-    },
-    "up_helly_aa": {
-      "start_date": "0127",
-      "end_date": "0127",
+    "chanukah": {
+      "start_date": "1205",
+      "end_date": "1205",
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "dynamic",
+      "name": "Hanukkah, Chanukah (חנוכה).",
+      "information": "",
+      "filename": "rd-chanukah-splash.svg"
+    },
+    "desert_kite_festival": {
+      "start_date": "0114",
+      "end_date": "0114",
+      "start_time": "0000",
+      "end_time": "2359",
+      "holiday_type": "dynamic",
+      "name": "International Desert Kite Festival.",
+      "information": "",
+      "filename": "rd-desert-kite-festival-splash.svg"
+    },
+    "up_helly_aa": {
+      "start_date": "0126",
+      "end_date": "0126",
+      "start_time": "0000",
+      "end_time": "2359",
+      "holiday_type": "dynamic",
+      "name": "Up Helly Aa.",
+      "information": "",
       "filename": "rd-up-helly-aa-splash.svg"
     },
     "groundhog_day": {
@@ -66,6 +80,8 @@
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "stable",
+      "name": "Groundhog Day, Journée de la marmotte, Murmeltiertag.",
+      "information": "",
       "filename": "rd-groundhog-day-splash.svg"
     },
     "setsubun": {
@@ -74,15 +90,9 @@
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "stable",
+      "name": "Setsubun (節分).",
+      "information": "",
       "filename": "rd-setsubun-splash.svg"
-    },
-    "valentines_day": {
-      "start_date": "0214",
-      "end_date": "0214",
-      "start_time": "0001",
-      "end_time": "2359",
-      "holiday_type": "stable",
-      "filename": "rd-valentines-splash.svg"
     },
     "chinese_new_year": {
       "start_date": "0205",
@@ -90,6 +100,8 @@
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "dynamic",
+      "name": "Chinese New Year, Spring Festival (春节).",
+      "information": "",
       "filename": "rd-lunar-goat-splash.svg"
     },
     "carnival": {
@@ -98,15 +110,19 @@
       "start_time": "0001",
       "end_time": "2359",
       "holiday_type": "dynamic",
+      "name": "Carnevale di Venezi, Mardi Gras, Carnaval do Brasil, Semmeldagen.",
+      "information": "",
       "filename": "rd-carnival-splash.svg"
     },
-    "holi": {
-      "start_date": "0303",
-      "end_date": "0303",
-      "start_time": "0000",
+    "valentines_day": {
+      "start_date": "0214",
+      "end_date": "0214",
+      "start_time": "0001",
       "end_time": "2359",
-      "holiday_type": "dynamic",
-      "filename": "rd-holi-splash.svg"
+      "holiday_type": "stable",
+      "name": "Saint Valentine's Day, Feast of Saint Valentine.",
+      "information": "",
+      "filename": "rd-valentines-splash.svg"
     },
     "retrodeck_birthday_gmday": {
       "start_date": "0304",
@@ -114,6 +130,8 @@
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "stable",
+      "name": "RetroDECK Birthday & International Game Master Day.",
+      "information": "",
       "filename": "rd-gm-bday-splash.svg"
     },
     "womens_day": {
@@ -122,7 +140,19 @@
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "stable",
+      "name": "International Women's Day.",
+      "information": "",
       "filename": "rd-womans-day-splash.svg"
+    },
+    "eid_al_fitr": {
+      "start_date": "0310",
+      "end_date": "0310",
+      "start_time": "0000",
+      "end_time": "2359",
+      "holiday_type": "dynamic",
+      "name": "Eid al-Fitr (عيد الفطر).",
+      "information": "",
+      "filename": "rd-eid-al-fitr-splash.svg"
     },
     "st_patricks_day": {
       "start_date": "0317",
@@ -130,30 +160,28 @@
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "stable",
+      "name": "Saint Patrick's Day or the Feast of Saint Patrick.",
+      "information": "",
       "filename": "rd-stpatricks-splash.svg"
     },
-    "eid_al_fitr": {
-      "start_date": "0320",
-      "end_date": "0320",
+    "holi": {
+      "start_date": "0322",
+      "end_date": "0322",
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "dynamic",
-      "filename": "rd-eid-al-fitr-splash.svg"
+      "name": "Holi.",
+      "information": "",
+      "filename": "rd-holi-splash.svg"
     },
-    "april_fools": {
-      "start_date": "0401",
-      "end_date": "0401",
-      "start_time": "0000",
-      "end_time": "2359",
-      "holiday_type": "stable",
-      "filename": "rd-april-fools-2026-splash.svg"
-    },
-    "fruhlingsfest": {
-      "start_date": "0425",
-      "end_date": "0428",
+    "festima": {
+      "start_date": "0330",
+      "end_date": "0330",
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "dynamic",
+      "name": "FESTIMA (Festival International des Masques et des Arts).",
+      "information": "Only held biennially even-numbered years.",
       "filename": "placeholder.svg"
     },
     "walpurgis": {
@@ -162,6 +190,8 @@
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "stable",
+      "name": "Walpurgis Night, Vappu, Valborgsmässoafton.",
+      "information": "",
       "filename": "rd-walpurgis-splash.svg"
     },
     "mayday": {
@@ -170,39 +200,59 @@
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "stable",
+      "name": "May Day, International Workers Day.",
+      "information": "",
       "filename": "rd-mayday-splash.svg"
     },
-    "kodomo_golden_week": {
+    "kodomo_no_hi": {
       "start_date": "0502",
       "end_date": "0505",
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "stable",
+      "name": " Kodomo no hi (こどもの日).",
+      "information": "",
       "filename": "rd-kodomo-golden-splash.svg"
     },
     "cheese_wake": {
-      "start_date": "0525",
-      "end_date": "0525",
+      "start_date": "0531",
+      "end_date": "0531",
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "dynamic",
+      "name": "Cooper's Hill Cheese-Rolling and Wake.",
+      "information": "",
       "filename": "rd-cheese-wake-splash.svg"
     },
-    "midsommarafton": {
-      "start_date": "0619",
-      "end_date": "0619",
+    "dragon_boat": {
+      "start_date": "0609",
+      "end_date": "0609",
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "dynamic",
+      "name": "Dragon Boat Festival (端午节).",
+      "information": "",
+      "filename": "rd-dragon-boat-festival-splash.svg"
+    },
+    "midsommarafton": {
+      "start_date": "0625",
+      "end_date": "0625",
+      "start_time": "0000",
+      "end_time": "2359",
+      "holiday_type": "dynamic",
+      "name": "Midsommarafton.",
+      "information": "",
       "filename": "rd-midsummer-splash.svg"
     },
-    "dragon_boat": {
-      "start_date": "0620",
-      "end_date": "0621",
+    "matariki": {
+      "start_date": "0626",
+      "end_date": "0626",
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "dynamic",
-      "filename": "rd-dragon-boat-festival-splash.svg"
+      "name": "Matariki.",
+      "information": "",
+      "filename": "rd-matariki-splash.svg"
     },
     "running_bulls": {
       "start_date": "0706",
@@ -210,6 +260,8 @@
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "stable",
+      "name": "Running of the bulls, Encierro de los toros.",
+      "information": "",
       "filename": "rd-running-bulls-splash.svg"
     },
     "tanabata": {
@@ -218,22 +270,18 @@
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "stable",
+      "name": "Tanabata (たなばた).",
+      "information": "",
       "filename": "rd-tanabata-splash.svg"
-    },
-    "matariki": {
-      "start_date": "0710",
-      "end_date": "0710",
-      "start_time": "0000",
-      "end_time": "2359",
-      "holiday_type": "dynamic",
-      "filename": "rd-matariki-splash.svg"
     },
     "mountain_day": {
       "start_date": "0811",
-      "end_date": "0812",
+      "end_date": "0811",
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "stable",
+      "name": "Mountain Day (山の日).",
+      "information": "",
       "filename": "placeholder.svg"
     },
     "obon": {
@@ -242,15 +290,29 @@
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "stable",
+      "name": "Obon (お盆).",
+      "information": "",
       "filename": "placeholder.svg"
     },
     "la_tomatina": {
-      "start_date": "0826",
-      "end_date": "0826",
+      "start_date": "0825",
+      "end_date": "0825",
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "dynamic",
+      "name": "La Tomatina.",
+      "information": "",
       "filename": "rd-la-tomatina-splash.svg"
+    },
+    "oktoberfest": {
+      "start_date": "0918",
+      "end_date": "0918",
+      "start_time": "0000",
+      "end_time": "2359",
+      "holiday_type": "dynamic",
+      "name": "Oktoberfest.",
+      "information": "",
+      "filename": "rd-oktoberfest-splash.svg"
     },
     "talk_like_a_pirate": {
       "start_date": "0919",
@@ -258,15 +320,9 @@
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "stable",
+      "name": "International Talk Like a Pirate Day.",
+      "information": "",
       "filename": "rd-pirate-splash.svg"
-    },
-    "oktoberfest": {
-      "start_date": "0920",
-      "end_date": "0920",
-      "start_time": "0000",
-      "end_time": "2359",
-      "holiday_type": "dynamic",
-      "filename": "rd-oktoberfest-splash.svg"
     },
     "tsukimi_mid_autumn": {
       "start_date": "0925",
@@ -274,7 +330,19 @@
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "dynamic",
+      "name": "Tsukimi (月見).",
+      "information": "",
       "filename": "placeholder.svg"
+    },
+    "diwali": {
+      "start_date": "1029",
+      "end_date": "1029",
+      "start_time": "0000",
+      "end_time": "2359",
+      "holiday_type": "dynamic",
+      "name": "Diwali, Dipavali.",
+      "information": "",
+      "filename": "rd-diwali-splash.svg"
     },
     "halloween": {
       "start_date": "1030",
@@ -282,6 +350,8 @@
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "stable",
+      "name": "Halloween.",
+      "information": "",
       "filename": "rd-halloween-splash.svg"
     },
     "dia_de_los_muertos": {
@@ -290,15 +360,9 @@
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "stable",
+      "name": "Dia de los Muertos, Day of the Dead.",
+      "information": "",
       "filename": "rd-dia-de-los-muertos-splash.svg"
-    },
-    "diwali": {
-      "start_date": "1108",
-      "end_date": "1108",
-      "start_time": "0000",
-      "end_time": "2359",
-      "holiday_type": "dynamic",
-      "filename": "rd-diwali-splash.svg"
     },
     "mens_day": {
       "start_date": "1119",
@@ -306,7 +370,19 @@
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "stable",
+      "name": "International Men's Day.",
+      "information": "",
       "filename": "rd-mens-day-splash.svg"
+    },
+    "thanksgiving_us": {
+      "start_date": "1125",
+      "end_date": "1125",
+      "start_time": "0000",
+      "end_time": "2359",
+      "holiday_type": "dynamic",
+      "name": "Thanksgiving Day (USA).",
+      "information": "",
+      "filename": "rd-thanksgiving-us-splash.svg"
     },
     "monkey_festival": {
       "start_date": "1128",
@@ -314,15 +390,9 @@
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "dynamic",
+      "name": "Monkey Buffet Festival.",
+      "information": "",
       "filename": "rd-monkey-festival-splash.svg"
-    },
-    "chanukah": {
-      "start_date": "1205",
-      "end_date": "1205",
-      "start_time": "0000",
-      "end_time": "2359",
-      "holiday_type": "dynamic",
-      "filename": "rd-chanukah-splash.svg"
     },
     "lucia": {
       "start_date": "1213",
@@ -330,6 +400,8 @@
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "stable",
+      "name": "Sankta Lucia, Santa Lucia, Saint Lucy's Day.",
+      "information": "",
       "filename": "rd-lucia-splash.svg"
     },
     "xmas": {
@@ -338,7 +410,19 @@
       "start_time": "0000",
       "end_time": "2359",
       "holiday_type": "stable",
+      "name": "Christmas, Jul, Yule.",
+      "information": "",
       "filename": "rd-xmas-splash.svg"
+    },
+    "new_year": {
+      "start_date": "1231",
+      "end_date": "1231",
+      "start_time": "0000",
+      "end_time": "2359",
+      "holiday_type": "stable",
+      "name": "New Year's Eve.",
+      "information": "",
+      "filename": "rd-new-year-splash.svg"
     }
   },
   "incompatible_presets": {
