@@ -1,32 +1,16 @@
 =========================================================================
-
-
- ____      _             ____  _____ ____ _  __  _____
-|  _ \ ___| |_ _ __ ___ |  _ \| ____/ ___| |/ / |_   _|__  __ _ _ __ ___
-| |_) / _ \ __| '__/ _ \| | | |  _|| |   | ' /    | |/ _ \/ _` | '_ ` _ \
-|  _ <  __/ |_| | | (_) | |_| | |__| |___| . \    | |  __/ (_| | | | | | |
-|_| \_\___|\__|_|  \___/|____/|_____\____|_|\_\   |_|\___|\__,_|_| |_| |_|
-
-
-
+                         RETRODECK TEAM
 =========================================================================
 
 ▶ XARGONWAN
-   • Founder – RetroDECK & Co‑founder of AmberELEC
-   • Primary Backend Architect (Framework, RetroENGINE, Configurator)
+   • Founder of RetroDECK
+   • General RetroDECK development.
 
 ▶ LAZORNE
    • Community Manager & Outreach Lead
-   • Testing Coordinator
    • Wiki Author & Maintainer
    • Component‑Configuration Specialist
-   •  Steam Input & Miscellaneous Input Integrations
-
-▶ JIANNAZZONE
-   • Web Development & Site Maintenance
-   • Godot Programming & UI/UX Design
-   • Community Outreach & Engagement
-   • Art & Asset Creation
+   • Steam Input & Miscellaneous Input Integrations
 
 ▶ ICENINE451
    • Lead Technical Architect
@@ -73,13 +57,18 @@ Your collective effort makes RetroDECK possible. Thank you!
 RetroDECK Alumni are former members of the RetroDECK Team that have moved on to other pastures.
 
 ▶ Lx32
-   • Did the work that got in the end SRM into RetroDECK.
+   • Got in the SRM and Steam Sync into RetroDECK.
 
 ▶ dottormac
-   • Did tons of bug hunting and testing in the early days.
+   • Tons of bug hunting and testing in the early days.
 
 ▶ MonkeyX
-   • Did Godot and other improvements.
+   • Godot and other improvements.
+
+   ▶ JIANNAZZONE
+   • Web Development & Site Maintenance
+   • Community Outreach & Engagement
+   • Art & Asset Creation
 
 =========================================================================
 
@@ -134,7 +123,7 @@ The RetroDECK ES-DE theme is a remix of the LaunchBox Mini Banner theme created 
 Weestuarty, DerSchlachter, and Dan Patrick.
 
 Adapted specifically for RetroDECK by:
-Weestuarty
+Weestuarty and additional Artwork by the RetroDECK Team
 
 =========================================================================
 
@@ -146,7 +135,7 @@ Weestuarty
 
 ▶ Lahrs Folder Iconset - Main
 
-Team Member Lahrs made this Iconset for RetroDECK
+RetroDECK Team Member Lahrs made this Iconset for RetroDECK
 Some of these icons are based on the original work of Dan Patrick,
 for which Lahrs obtained permission to incorporate and adapt.
 
@@ -158,20 +147,26 @@ for which Lahrs obtained permission to incorporate and adapt.
             RetroDECK Mascot: Reiki the Cyber Shark
 =========================================================================
 
-
 ▶ Artwork & Mascot Design - Tyson Tan (钛山)
 
 We are honored to collaborate with a highly regarded FOSS artist
 who has generously contributed his time and passion to the RetroDECK Mascot.
 
-Check out the portfolio: https://tysontan.com/
+https://retrodeck.readthedocs.io/en/latest/wiki_development/graphics/reiki/reiki/
+
+Portfolio:
+
+- https://tysontan.com/
+- https://tai3.cn/
 
 
 ▶ Assistance with the First Iteration of the VRoid Mascot
 
-Initial development support for the VRoid mascot was provided by:
+Initial development support for the first VRoid mascot was provided by:
 
-@﹒⪩⪨﹒moth﹒⪩⪨﹒
+⪩⪨﹒moth﹒⪩⪨ / Icestormyy
+
+Sadly this never materialized as we went for another direction.
 
 =========================================================================
 
