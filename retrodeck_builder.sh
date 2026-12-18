@@ -129,11 +129,11 @@ fi
 if [[ "$NO_BUILD" != "true" ]]; then
     echo ""
     echo "Installing dependencies..."
-    curl "https://raw.githubusercontent.com/RetroDECK/components-template/main/automation_tools/install_dependencies.sh" | bash
+    bash "automation_tools/install_dependencies.sh"
     echo ""
 else
     echo "Skipping dependency installation (NO_BUILD mode)."
-    curl "https://raw.githubusercontent.com/RetroDECK/components-template/main/automation_tools/install_dependencies.sh" | cat
+    cat "automation_tools/install_dependencies.sh"
 fi
 
 ## BUILD ID GENERATION
