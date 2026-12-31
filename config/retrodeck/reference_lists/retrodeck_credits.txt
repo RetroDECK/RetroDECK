@@ -1,61 +1,31 @@
 =========================================================================
-
-
- ____      _             ____  _____ ____ _  __  _____
-|  _ \ ___| |_ _ __ ___ |  _ \| ____/ ___| |/ / |_   _|__  __ _ _ __ ___
-| |_) / _ \ __| '__/ _ \| | | |  _|| |   | ' /    | |/ _ \/ _` | '_ ` _ \
-|  _ <  __/ |_| | | (_) | |_| | |__| |___| . \    | |  __/ (_| | | | | | |
-|_| \_\___|\__|_|  \___/|____/|_____\____|_|\_\   |_|\___|\__,_|_| |_| |_|
-
-
-
+                         RETRODECK TEAM
 =========================================================================
 
 ▶ XARGONWAN
-
-Primary founder and driving force behind RetroDECK also one founding member of AmberELEC.
-
-   • Component Wrappers
-   • Initial concept
-   • Initial concept       
-
-▶ ICENINE451
-
-Lead Technical Architect: Creator and primary architect of the RetroDECK ecosystem. Including the RetroDECK Framework and RetroDECK Configurator, alongside additional cool things.
-
-   • Backend Development & API Design
-   • Creator of RetroDECK Configurator & Framework
-   • 
+   • Founder of RetroDECK
+   • General RetroDECK development.
 
 ▶ LAZORNE
-
-Orchestrates community engagement, technical coordination and project governance to ensure the ecosystem's stability and growth.
-
    • Community Manager & Outreach Lead
+   • Wiki Author & Maintainer
    • Component‑Configuration Specialist
    • Steam Input & Miscellaneous Input Integrations
-   • Testing Coordinator
-   • Wiki Author & Maintainer 
+
+▶ ICENINE451
+   • Lead Technical Architect
+   • Creator of RetroDECK Configurator & Framework
+   • Backend Development & API Design
+
+▶ WALLK
+   • Godot Development Specialist
 
 ▶ LAHRS
-
-Arcade Veteran & Retro Specialist
-
-Deeply knowledgeable in retro gaming history and architecture. 
-
-Serving as a vital link between technical development and the user base also got expertise in artistic direction and iconography.
-
    • Arcade Veteran & Retro Knowledge Authority
-   • Component‑Configuration Specialist
+   • Component Configurations
    • Community Management & Support
    • Feature Requests & Issue Handling
    • Testing, Art & Assets, Wiki Documentation
-
-▶ WALLK
-
-Specializes in the design, implementation and optimization of the Godot game engine parts in RetroDECK.
-
-   • Godot Development Specialist
 
 =========================================================================
 
@@ -87,18 +57,18 @@ Your collective effort makes RetroDECK possible. Thank you!
 RetroDECK Alumni are former members of the RetroDECK Team that have moved on to other pastures.
 
 ▶ Lx32
-   • Did the work that got in the end SRM into RetroDECK.
+   • Got in the SRM and Steam Sync into RetroDECK.
 
 ▶ dottormac
-   • Did tons of bug hunting and testing in the early days.
+   • Tons of bug hunting and testing in the early days.
 
 ▶ MonkeyX
-   • Did Godot and other improvements.
+   • Godot and other improvements.
 
-▶ JIANNAZZONE
+   ▶ JIANNAZZONE
    • Web Development & Site Maintenance
+   • Community Outreach & Engagement
    • Art & Asset Creation
-
 
 =========================================================================
 
@@ -153,7 +123,7 @@ The RetroDECK ES-DE theme is a remix of the LaunchBox Mini Banner theme created 
 Weestuarty, DerSchlachter, and Dan Patrick.
 
 Adapted specifically for RetroDECK by:
-Weestuarty
+Weestuarty and additional Artwork by the RetroDECK Team
 
 =========================================================================
 
@@ -165,7 +135,7 @@ Weestuarty
 
 ▶ Lahrs Folder Iconset - Main
 
-Team Member Lahrs made this Iconset for RetroDECK
+RetroDECK Team Member Lahrs made this Iconset for RetroDECK
 Some of these icons are based on the original work of Dan Patrick,
 for which Lahrs obtained permission to incorporate and adapt.
 
@@ -177,20 +147,26 @@ for which Lahrs obtained permission to incorporate and adapt.
             RetroDECK Mascot: Reiki the Cyber Shark
 =========================================================================
 
-
 ▶ Artwork & Mascot Design - Tyson Tan (钛山)
 
 We are honored to collaborate with a highly regarded FOSS artist
 who has generously contributed his time and passion to the RetroDECK Mascot.
 
-Check out the portfolio: https://tysontan.com/
+https://retrodeck.readthedocs.io/en/latest/wiki_development/graphics/reiki/reiki/
+
+Portfolio:
+
+- https://tysontan.com/
+- https://tai3.cn/
 
 
 ▶ Assistance with the First Iteration of the VRoid Mascot
 
-Initial development support for the VRoid mascot was provided by:
+Initial development support for the first VRoid mascot was provided by:
 
-@﹒⪩⪨﹒moth﹒⪩⪨﹒
+⪩⪨﹒moth﹒⪩⪨ / Icestormyy
+
+Sadly this never materialized as we went for another direction.
 
 =========================================================================
 
