@@ -101,17 +101,19 @@
     <project_license>GPL-3.0</project_license>
     <metadata_license>CC0-1.0</metadata_license>
     <releases>
-        <release version="0.10.11b" date="2026-12-15">
+        <release version="0.10.11b" date="2027-01-02">
             <url>https://retrodeck.readthedocs.io/en/latest/wiki_rd_versions/version_0.10.0b/0.10.11b/</url>
             <description>
                 <p>ADDED:</p>
                 <ul>
-                    <li>RetroArch: Added Twixel Core as a New Year Gift.</li>
+                    <li>RetroArch: Backported Twixel Core as a secret preview New Year Gift from 0.11.0.</li>
                     <li>Easter Eggs: Added some more easter eggs.</li>
+                    <li>Icons: Backported icon changes from 0.11.0.</li>
                 </ul>
                 <p>FIXED/CHANGED:</p>
                 <ul>
-                    <li>Easter Eggs: Updated for 2027.</li>
+                    <li>Easter Eggs: Updated dates for 2027.</li>
+                    <li>Docs: Backported multiple updated documentation files from 0.11.0.</li>
                 </ul>
                 <p>UPDATED:</p>
                 <ul>
